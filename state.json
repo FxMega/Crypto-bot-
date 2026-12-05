@@ -1,46 +1,6 @@
 {
  "open": [
   {
-   "sym": "BNB",
-   "side": "SELL",
-   "grade": "A+",
-   "setup": "CRT",
-   "setup_t": 1796429700000,
-   "entry": 431.87,
-   "sl": 437.685,
-   "be_at": 426.055,
-   "tp1_px": 423.14750000000004,
-   "tp2_px": 414.425,
-   "chase": 428.9625,
-   "rr": 3.0,
-   "news_checked": true,
-   "id": "BNB|SELL|1796429700000",
-   "opened": 1796431786.727295,
-   "checked": 1796431680000,
-   "be": false,
-   "tp1": false
-  },
-  {
-   "sym": "XRP",
-   "side": "SELL",
-   "grade": "A+",
-   "setup": "CRT+CSD",
-   "setup_t": 1796428800000,
-   "entry": 0.7305,
-   "sl": 0.7471071428571429,
-   "be_at": 0.7138928571428572,
-   "tp1_px": 0.7055892857142858,
-   "tp2_px": 0.6806785714285716,
-   "chase": 0.7221964285714286,
-   "rr": 3.0,
-   "news_checked": true,
-   "id": "XRP|SELL|1796428800000",
-   "opened": 1796431786.727295,
-   "checked": 1796431680000,
-   "be": false,
-   "tp1": false
-  },
-  {
    "sym": "NEAR",
    "side": "SELL",
    "grade": "A+",
@@ -56,7 +16,7 @@
    "news_checked": true,
    "id": "NEAR|SELL|1796427900000",
    "opened": 1796431786.727295,
-   "checked": 1796431680000,
+   "checked": 1796459400000,
    "be": false,
    "tp1": false
   },
@@ -76,7 +36,7 @@
    "news_checked": true,
    "id": "DOT|SELL|1796428800000",
    "opened": 1796431786.727295,
-   "checked": 1796431680000,
+   "checked": 1796459400000,
    "be": false,
    "tp1": false
   },
@@ -96,7 +56,7 @@
    "news_checked": true,
    "id": "SOL|SELL|1796427900000",
    "opened": 1796431786.727295,
-   "checked": 1796431680000,
+   "checked": 1796459400000,
    "be": false,
    "tp1": false
   }
@@ -114,7 +74,7 @@
   "SOL|SELL|1796427900000": 1796431786.727295
  },
  "news": {
-  "fetched": 1796431786.3302379,
+  "fetched": 1796459467.6484783,
   "events": [
    {
     "ts": 1796391000.0,
