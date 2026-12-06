@@ -9,22 +9,47 @@
   "SOL|SELL|1796427900000": 1796431786.727295
  },
  "news": {
-  "fetched": 1796529824.3400397,
+  "fetched": 1796562885.7454247,
   "events": [
    {
-    "ts": 1796391000.0,
+    "ts": 1796842800.0,
     "cur": "USD",
-    "title": "Average Hourly Earnings m/m"
+    "title": "Federal Funds Rate"
    },
    {
-    "ts": 1796391000.0,
+    "ts": 1796842800.0,
     "cur": "USD",
-    "title": "Non-Farm Employment Change"
+    "title": "FOMC Economic Projections"
    },
    {
-    "ts": 1796391000.0,
+    "ts": 1796842800.0,
     "cur": "USD",
-    "title": "Unemployment Rate"
+    "title": "FOMC Statement"
+   },
+   {
+    "ts": 1796844600.0,
+    "cur": "USD",
+    "title": "FOMC Press Conference"
+   },
+   {
+    "ts": 1796909400.0,
+    "cur": "USD",
+    "title": "Core CPI m/m"
+   },
+   {
+    "ts": 1796909400.0,
+    "cur": "USD",
+    "title": "Core CPI y/y"
+   },
+   {
+    "ts": 1796909400.0,
+    "cur": "USD",
+    "title": "CPI m/m"
+   },
+   {
+    "ts": 1796909400.0,
+    "cur": "USD",
+    "title": "CPI y/y"
    }
   ]
  }
