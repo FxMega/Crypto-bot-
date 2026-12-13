@@ -1,46 +1,5 @@
 {
- "open": [
-  {
-   "sym": "BNB",
-   "side": "BUY",
-   "grade": "A+",
-   "setup": "CRT",
-   "setup_t": 1797126300000,
-   "entry": 452.6,
-   "sl": 451.175,
-   "be_at": 454.02500000000003,
-   "tp1_px": 454.73750000000007,
-   "tp2_px": 456.87500000000006,
-   "chase": 453.3125,
-   "rr": 3.0,
-   "news_checked": true,
-   "id": "BNB|BUY|1797126300000",
-   "opened": 1797128547.7997363,
-   "checked": 1797128460000,
-   "be": false,
-   "tp1": false
-  },
-  {
-   "sym": "DOGE",
-   "side": "BUY",
-   "grade": "A+",
-   "setup": "CRT",
-   "setup_t": 1797126300000,
-   "entry": 0.04803,
-   "sl": 0.047821607142857145,
-   "be_at": 0.04823839285714286,
-   "tp1_px": 0.04834258928571429,
-   "tp2_px": 0.04865517857142858,
-   "chase": 0.04813419642857143,
-   "rr": 3.0,
-   "news_checked": true,
-   "id": "DOGE|BUY|1797126300000",
-   "opened": 1797128547.7997363,
-   "checked": 1797128460000,
-   "be": false,
-   "tp1": false
-  }
- ],
+ "open": [],
  "seen": {
   "DOGE|SELL|1797018300000": 1797021698.1026444,
   "NEAR|SELL|1797020100000": 1797021698.1026444,
@@ -49,47 +8,27 @@
   "DOGE|BUY|1797126300000": 1797128547.7997363
  },
  "news": {
-  "fetched": 1797128547.7990537,
+  "fetched": 1797178508.946885,
   "events": [
    {
-    "ts": 1796842800.0,
+    "ts": 1797341400.0,
     "cur": "USD",
-    "title": "Federal Funds Rate"
+    "title": "Core PPI m/m"
    },
    {
-    "ts": 1796842800.0,
+    "ts": 1797341400.0,
     "cur": "USD",
-    "title": "FOMC Economic Projections"
+    "title": "PPI m/m"
    },
    {
-    "ts": 1796842800.0,
+    "ts": 1797427800.0,
     "cur": "USD",
-    "title": "FOMC Statement"
+    "title": "Core Retail Sales m/m"
    },
    {
-    "ts": 1796844600.0,
+    "ts": 1797427800.0,
     "cur": "USD",
-    "title": "FOMC Press Conference"
-   },
-   {
-    "ts": 1796909400.0,
-    "cur": "USD",
-    "title": "Core CPI m/m"
-   },
-   {
-    "ts": 1796909400.0,
-    "cur": "USD",
-    "title": "Core CPI y/y"
-   },
-   {
-    "ts": 1796909400.0,
-    "cur": "USD",
-    "title": "CPI m/m"
-   },
-   {
-    "ts": 1796909400.0,
-    "cur": "USD",
-    "title": "CPI y/y"
+    "title": "Retail Sales m/m"
    }
   ]
  }
