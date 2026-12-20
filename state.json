@@ -9,27 +9,17 @@
   "BNB|BUY|1797717600000": 1797721640.677631
  },
  "news": {
-  "fetched": 1797731426.663391,
+  "fetched": 1797750590.0850458,
   "events": [
    {
-    "ts": 1797341400.0,
+    "ts": 1798032600.0,
     "cur": "USD",
-    "title": "Core PPI m/m"
+    "title": "Core PCE Price Index m/m"
    },
    {
-    "ts": 1797341400.0,
+    "ts": 1798032600.0,
     "cur": "USD",
-    "title": "PPI m/m"
-   },
-   {
-    "ts": 1797427800.0,
-    "cur": "USD",
-    "title": "Core Retail Sales m/m"
-   },
-   {
-    "ts": 1797427800.0,
-    "cur": "USD",
-    "title": "Retail Sales m/m"
+    "title": "Final GDP q/q"
    }
   ]
  }
