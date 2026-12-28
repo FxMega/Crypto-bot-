@@ -16,9 +16,9 @@
    "news_checked": true,
    "id": "XRP|SELL|1798425000000",
    "opened": 1798427279.6844952,
-   "checked": 1798427160000,
-   "be": false,
-   "tp1": false
+   "checked": 1798456320000,
+   "be": true,
+   "tp1": true
   },
   {
    "sym": "NEAR",
@@ -36,9 +36,9 @@
    "news_checked": true,
    "id": "NEAR|SELL|1798425000000",
    "opened": 1798427279.6844952,
-   "checked": 1798427160000,
-   "be": false,
-   "tp1": false
+   "checked": 1798456320000,
+   "be": true,
+   "tp1": true
   },
   {
    "sym": "SOL",
@@ -56,9 +56,9 @@
    "news_checked": true,
    "id": "SOL|SELL|1798425000000",
    "opened": 1798427279.6844952,
-   "checked": 1798427160000,
-   "be": false,
-   "tp1": false
+   "checked": 1798456320000,
+   "be": true,
+   "tp1": true
   }
  ],
  "seen": {
@@ -75,7 +75,7 @@
   "SOL|SELL|1798425000000": 1798427279.6844952
  },
  "news": {
-  "fetched": 1798427279.6837265,
+  "fetched": 1798456433.7736301,
   "events": [
    {
     "ts": 1798657200.0,
