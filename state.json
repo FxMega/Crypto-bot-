@@ -1,26 +1,6 @@
 {
  "open": [
   {
-   "sym": "DOT",
-   "side": "SELL",
-   "grade": "A+",
-   "setup": "CRT",
-   "setup_t": 1798823700000,
-   "entry": 0.535,
-   "sl": 0.544875,
-   "be_at": 0.5251250000000001,
-   "tp1_px": 0.5201875,
-   "tp2_px": 0.5053750000000001,
-   "chase": 0.5300625000000001,
-   "rr": 3.0,
-   "news_checked": true,
-   "id": "DOT|SELL|1798823700000",
-   "opened": 1798827283.560019,
-   "checked": 1798846620000,
-   "be": true,
-   "tp1": true
-  },
-  {
    "sym": "XRP",
    "side": "SELL",
    "grade": "A+",
@@ -36,9 +16,9 @@
    "news_checked": true,
    "id": "XRP|SELL|1798845300000",
    "opened": 1798846723.2704487,
-   "checked": 1798846620000,
-   "be": false,
-   "tp1": false
+   "checked": 1798861200000,
+   "be": true,
+   "tp1": true
   }
  ],
  "seen": {
@@ -56,7 +36,7 @@
   "XRP|SELL|1798845300000": 1798846723.2704487
  },
  "news": {
-  "fetched": 1798846722.7630856,
+  "fetched": 1798861295.8698754,
   "events": [
    {
     "ts": 1798657200.0,
